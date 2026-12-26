@@ -1,0 +1,24 @@
+{
+  "name": "pi-droprouter",
+  "version": "1.0.0",
+  "description": "DropRouter model provider for pi",
+  "type": "module",
+  "license": "MIT",
+  "author": "DropRouter",
+  "homepage": "https://droprouter.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JaredStivala/pi-droprouter.git"
+  },
+  "keywords": ["pi-package"],
+  "files": ["index.ts", "README.md", "LICENSE"],
+  "scripts": {
+    "test": "node --test"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "pi": {
+    "extensions": ["./index.ts"]
+  }
+}
